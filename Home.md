@@ -22,6 +22,6 @@ Testing revealed two issues:
 
 2. In the SNAP desktop viewer, the new bands and the image bands were displayed in opposite East-West sense, i.e. pixels reversed in the x direction (x --> 511-x). It is not clear at this stage how this discrepancy arises. It could be inherent in SNAP or in the GBT-UBT-Tool code or a mismatch between them in the way the PixelOperator is used. In any case, a workaround has been implemented as an optional processing parameter, to manually flip the product, assuming a standard product width of 512 pixels. This is enabled by default, so now the new product appears correctly as expected when viewed in SNAP.
 
-Further testing and evaluation by expert users would be welcome.
+Notes and test report ALTS.REP.032 available on request from Telespazio VEGA UK Ltd. Further testing and evaluation by expert users would be welcome.
  
 The source code was published on 4 October 2016 at: https://github.com/senbox-org/snap-regridding
