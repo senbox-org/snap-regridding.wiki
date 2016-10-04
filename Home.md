@@ -10,6 +10,8 @@ Advanced Along-Track Scanning Radiometer (AATSR) produces a Top of Atmosphere (T
 
 This AATSR Ungridding Operator is implemented as AatsrUngiddingOp, a specialised type of PixelOperator. The SNAP environment effectively replaces the processing management and product read-write functionality. The new Operator achieved a 40% net reduction in source code compared to the GBT-UBT-Tool.
 
+![Processing Parameters Dialog](https://github.com/senbox-org/snap-regridding/blob/master/ProcessingParametersDialog.png)
+
 Some advanced features of GBT-Tool have been removed. 
 * Options to trim and subset the product were not included as these would change the product size and are available elsewhere. 
 * The optional orthorectification using DEM file requires additional orbit propagation libraries and for simplicity is not included in the new Operator. 
