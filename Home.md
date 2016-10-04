@@ -13,7 +13,7 @@ This AATSR Ungridding Operator is implemented as AatsrUngiddingOp, a specialised
 Some advanced features of the GBT-UBT-Tool have been omitted:
 * Options to trim and subset the product were not included as these would change the product size and are available elsewhere. 
 * The optional orthorectification using DEM file requires additional orbit propagation libraries and for simplicity is not included in the new Operator. 
-* The instrument Field of View (FOV) bands was implemented as an option, but the code (method 3) could not be ported due to difficulties with JAI libraries. The two alternative methods were tried but the results appeared suspect. Therefore the FOV parameters have been hidden altogether from the user interface.
+* Instrument Field of View (FOV) was implemented as an option, but the code (method 3) could not be ported due to difficulties with JAI libraries. The two alternative methods were tried but the results appeared suspect. Therefore the FOV parameters have been hidden altogether from the user interface.
 * No other changes were (knowingly) made to algorithm.
 
 Testing revealed two issues:
