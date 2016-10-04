@@ -18,9 +18,9 @@ Some advanced features of the GBT-UBT-Tool have been omitted:
 
 Testing revealed two issues:
  
-1.  The new bands appear to be shifted down in the y direction (y --> y+1); this behaviour is also present in the GBT-UBT-Tool. It could be a minor bug in the original algorithm. It is not considered feasible to address this at present, so it should simply be noted as a “known Issue”.
+1.  The new bands appear to be shifted down in the y direction (y --> y+1); this behaviour is also present in the GBT-UBT-Tool. It could be a minor bug in the original algorithm. It is not considered feasible to address this at present, so it should simply be noted as a **known Issue**.
 
-2. In the SNAP desktop viewer, the new bands and the image bands were displayed in opposite East-West sense, i.e. pixels reversed in the x direction (x --> 511-x). It is not clear at this stage how this discrepancy arises. It could be inherent in SNAP or in the GBT-UBT-Tool code or a mismatch between them in the way the PixelOperator is used. In any case, a workaround has been implemented as an optional processing parameter, to manually flip the product, assuming a standard product width of 512 pixels. This is enabled by default, so now the new product appears correctly as expected when viewed in SNAP.
+2. In the SNAP desktop viewer, the new bands and the image bands were displayed in opposite East-West sense, i.e. pixels reversed in the x direction (x --> 511-x). It is not clear at this stage how this discrepancy arises. It could be inherent in SNAP or in the GBT-UBT-Tool code or a mismatch between them in the way the PixelOperator is used. In any case, a workaround has been implemented as an optional processing parameter, to manually flip the product, assuming a standard product width of 512 pixels. This is enabled by default, so now the new product **appears correctly** as expected when viewed in SNAP.
 
 Notes and test report ALTS.REP.032 available on request from Telespazio VEGA UK Ltd. Further testing and evaluation by expert users would be welcome.
  
