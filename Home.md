@@ -13,12 +13,12 @@ This AATSR Ungridding Operator is implemented as AatsrUngiddingOp, a specialised
 Some advanced features of the GBT-UBT-Tool have been omitted:
 * Options to trim and subset the product were not included as these would change the product size and are available elsewhere. 
 * The optional orthorectification using DEM file requires additional orbit propagation libraries and for simplicity is not included in the new Operator. 
-* The FOV was intended for inclusion but the code (method 3) could not be ported due to difficulties with JAI libraries. After experimenting with the alternative, simpler methods, the FOV option has been hidden altogether from the user interface. 
+* The instrument Field of View (FOV) bands was implemented as an option, but the code (method 3) could not be ported due to difficulties with JAI libraries. The two alternative methods were tried but the results appeared suspect. Therefore the FOV parameters have been hidden altogether from the user interface.
 * No other changes were (knowingly) made to algorithm.
 
 Testing revealed two issues:
  
-1.  The new bands appear to be shifted down in the y direction (y --> y+1); this behaviour is also present in the GBT-UBT-Tool. It could be a minor bug in the original algorithm. It is not considered feasible to address this at present, so it should simply be noted as a **known Issue**.
+1.  The new bands appear to be shifted down in the y direction (y --> y+1); this behaviour is also present in the GBT-UBT-Tool. It could be a minor bug in the original algorithm. It was not possible to address this in the time available, so it should be noted as a **known Issue**.
 
 2. In the SNAP desktop viewer, the new bands and the image bands were displayed in opposite East-West sense, i.e. pixels reversed in the x direction (x --> 511-x). It is not clear at this stage how this discrepancy arises. It could be inherent in SNAP or in the GBT-UBT-Tool code or a mismatch between them in the way the PixelOperator is used. In any case, a workaround has been implemented as an optional processing parameter, to manually flip the product, assuming a standard product width of 512 pixels. This is enabled by default, so now the new product **appears correctly** as expected when viewed in SNAP.
 
