@@ -1,5 +1,3 @@
-Welcome to the snap-regridding wiki!
-
 # AATSR Ungridding Operator
 
 This is an adaption (port) by Phil Beavis of the GBT-UBT-Tool v1.6 by Alasdhair Beaton, published in 2015 at https://github.com/Telespazio-VEGA-UK/GBT-UBT-Tool . Please refer to the original documentation there; also the AATSR Expert Support Laboratory Technical Note: Instrument Pixel Co-ordinates and Measurement Times from AATSR Products, Andrew R. Birks, March 2010, available at  https://earth.esa.int/pub/ESA_DOC/ENVISAT/AATSR/Instrument_Pixel_Coordinates_and_Measurement_Time.pdf
