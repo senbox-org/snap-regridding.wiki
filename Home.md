@@ -12,7 +12,7 @@ This AATSR Ungridding Operator is implemented as AatsrUngiddingOp, a specialised
 
 ![Processing Parameters Dialog](https://github.com/senbox-org/snap-regridding/blob/master/ProcessingParametersDialog.png)
 
-Some advanced features of GBT-Tool have been removed. 
+Some advanced features of the GBT-UBT-Tool have been omitted:
 * Options to trim and subset the product were not included as these would change the product size and are available elsewhere. 
 * The optional orthorectification using DEM file requires additional orbit propagation libraries and for simplicity is not included in the new Operator. 
 * The FOV was intended for inclusion but the code (method 3) could not be ported due to difficulties with JAI libraries. After experimenting with the alternative, simpler methods, the FOV option has been hidden altogether from the user interface. 
